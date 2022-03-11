@@ -80,11 +80,11 @@
 
 ## 其他方案
 
-从终端启动yesplaymusic，并保持终端开启
+从终端启动 YesPlayMusic，并保持终端开启
 
 补充：
-需要使用setup版本，如果是单文件版，将exe以压缩文件打开，并解压其中的`$PLUGINSDIR/app-64.7z`
-里面是程序的运行文件，运行其中的`YesPlayMusic.exe`即可
+需要使用 Setup 版本，如果是单文件版，請将 exe 以压缩文件打开，并解压其中的 `$PLUGINSDIR/app-64.7z`，
+里面是程序的运行文件，运行其中的 `YesPlayMusic.exe` 即可。
 
 ## 没有想提出的问题？
 
