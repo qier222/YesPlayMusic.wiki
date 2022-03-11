@@ -1,4 +1,4 @@
-> 建议您阅读应用的 [常见问题解答](https://github.com/qier222/YesPlayMusic/issues/552)，以及在提问前查阅 [issues](https://github.com/qier222/YesPlayMusic/issues) 和 [discussions](https://github.com/qier222/YesPlayMusic/discussions)。
+> 建议您提问前查阅 [issues](https://github.com/qier222/YesPlayMusic/issues) 和 [discussions](https://github.com/qier222/YesPlayMusic/discussions)。
 
 >  💡 本文收集了一些群中常问的问题。你可以使用浏览器的页面内查找（tip：按 `Ctrl` + `F`）来快速找到问题。
 
