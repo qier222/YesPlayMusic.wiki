@@ -72,23 +72,7 @@
 
 ![Windows 系统下播放时的 UNM 弹窗](https://user-images.githubusercontent.com/96377681/147851950-52d774ce-58b9-450a-b3f2-acc6e895d7dc.png)
 
-> 💡 参考了 [#1145](https://github.com/qier222/YesPlayMusic/issues/1145) [disc#1238](https://github.com/qier222/YesPlayMusic/discussions/1238)
-
-## 下载修正版
-
-**下载此修正版**：[ypm-win-patch-0.4.3-win64.zip](https://1drv.ms/u/s!AiC-9Gl0ltrag9ou2gaLo9VVOIrQQw?e=VpeQEH)
-
-如果您所在的网络不方便访问 OneDrive 个人版及相关服务，也可以使用以下的蓝奏 link：[https://gblock.lanzoup.com/iiVcYzsx9bg](https://gblock.lanzoup.com/iiVcYzsx9bg)（完全照原样提供）
-
-**详细教学**：<https://github.com/qier222/YesPlayMusic/discussions/1238>
-
-## 其他方案
-
-从终端启动 YesPlayMusic，并保持终端开启
-
-补充：
-需要使用 Setup 版本，如果是单文件版，請将 exe 以压缩文件打开，并解压其中的 `$PLUGINSDIR/app-64.7z`，
-里面是程序的运行文件，运行其中的 `YesPlayMusic.exe` 即可。
+升级到 YesPlayMusic 0.4.5 即可。0.4.5 版本解决了这个问题。
 
 ## 为什么首页的 Apple Music 歌单不会自动换新？
 
