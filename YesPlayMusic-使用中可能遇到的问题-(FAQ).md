@@ -90,6 +90,10 @@
 需要使用 Setup 版本，如果是单文件版，請将 exe 以压缩文件打开，并解压其中的 `$PLUGINSDIR/app-64.7z`，
 里面是程序的运行文件，运行其中的 `YesPlayMusic.exe` 即可。
 
+## 为什么首页的 Apple Music 歌单不会自动换新？
+
+v1 的 Apple Music 歌单是写死的，纯粹是为了增加 YesPlayMusic 首页歌单的美感。
+
 ## 没有想提出的问题？
 
 欢迎 [开 issue](https://github.com/qier222/YesPlayMusic/issues/new/choose)、在 [discussions](https://github.com/qier222/YesPlayMusic/discussions) 提出，或者是到 Telegram 询问，开发者将尽量为您解决。
