@@ -72,7 +72,7 @@
 
 ![Windows 系统下播放时的 UNM 弹窗](https://user-images.githubusercontent.com/96377681/147851950-52d774ce-58b9-450a-b3f2-acc6e895d7dc.png)
 
-升级到 YesPlayMusic 0.4.5 即可。0.4.5 版本解决了这个问题。
+升级到 [YesPlayMusic 0.4.5](https://github.com/qier222/YesPlayMusic/releases/tag/v0.4.5) 即可。0.4.5 版本解决了这个问题。
 
 ## 为什么首页的 Apple Music 歌单不会自动换新？
 
