@@ -10,6 +10,10 @@
 
 您可以先尝试重启 YesPlayMusic。如果还是不行，请检查 10754 端口被谁占用。若未知占用者是哪个进程，重启设备亦不失为一个好方法。
 
+## 应用显示 `Error: The specified module could not be found.` 如何处理？
+
+安装 Microsoft Visual C++ Redistributable packages for Visual Studio 2015, 2017, 2019, and 2022 Runtime 即可: <https://docs.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022>
+
 ## 应用无法正常加载？
 
 ![应用无法正常加载的画面](https://user-images.githubusercontent.com/28441561/157833433-fdcdd4bd-bd37-449d-86eb-d8c4d415529b.png)
