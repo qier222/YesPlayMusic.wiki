@@ -16,7 +16,7 @@
 
 ## 应用无法正常加载？
 
-![应用无法正常加载的画面](https://user-images.githubusercontent.com/28441561/157833433-fdcdd4bd-bd37-449d-86eb-d8c4d415529b.png)
+<img src="https://user-images.githubusercontent.com/28441561/157833433-fdcdd4bd-bd37-449d-86eb-d8c4d415529b.png" alt="应用无法正常加载的画面" width="800px"></img>
 
 您可以尝试：
 
@@ -24,6 +24,10 @@
 - 更换 DNS 服务器（如 1.1.1.1 、 114.114.114.114 等）
   - [如何更改DNS服务器？](https://adguard-dns.com/zh_cn/public-dns.html)
 - 关闭现有的 UnblockNeteaseMusic 服务实例（如路由器和本地存在的服务）
+
+如果你有使用 OpenWrt 的话，那你很有可能有开启这个模组（功能）。需要先关起来才可以使用 YesPlayMusic（感谢 Rio 朋友提供的截图！）：
+
+<img src="https://user-images.githubusercontent.com/28441561/173991992-94805179-5214-4237-946e-1239e8785197.jpg" alt="OpenWrt “解锁网易云灰色音乐” 模组关闭指引，credit: Rio" width="800px"></img>
 
 ## 有计划支持 桌面歌词 / 状态栏歌词吗？
 
