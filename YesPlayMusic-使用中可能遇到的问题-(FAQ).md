@@ -4,7 +4,7 @@
 
 ## 项目 Demo 无法登录、无法查看任何歌单信息
 
-网易云端似乎不欢迎官方实例使用 API，因此阻挡了从我们实例送出的请求。请自行参考[README](https://github.com/qier222/YesPlayMusic#%EF%B8%8F-%E9%83%A8%E7%BD%B2%E8%87%B3-vercel)部署实例。
+网易云端似乎不欢迎官方实例使用 API，因此阻挡了从我们实例送出的请求。请自行参考 [帮助文件](https://github.com/qier222/YesPlayMusic#%EF%B8%8F-%E9%83%A8%E7%BD%B2%E8%87%B3-vercel) 部署实例。
 
 ## 应用工作不正常，如何卸载重装客户端？
 
