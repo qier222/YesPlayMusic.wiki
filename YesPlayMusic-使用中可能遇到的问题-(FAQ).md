@@ -2,6 +2,10 @@
 
 >  💡 本文收集了一些群中常问的问题。你可以使用浏览器的页面内查找（tip：按 `Ctrl` + `F`，或旁边的侧边栏，以快速找到问题。
 
+## 项目 Demo 无法登录、无法查看任何歌单信息
+
+网易云端似乎不欢迎官方实例使用 API，因此阻挡了从我们实例送出的请求。请自行参考[README](https://github.com/qier222/YesPlayMusic#%EF%B8%8F-%E9%83%A8%E7%BD%B2%E8%87%B3-vercel)部署实例。
+
 ## 应用工作不正常，如何卸载重装客户端？
 
 按 <kbd>F12</kbd> 打开控制台，输入 `resetApp()`，再重启客户端，即可重置客户端。
@@ -35,6 +39,10 @@
 
 您可以使用 [YesPlayMusicOSD](https://github.com/shih-liang/YesPlayMusicOSD) 这个 fork 版本。（许久未更新）
 
+如果您正在使用Windows 10/11，可以尝试 【[热词](https://www.microsoft.com/store/productId/9MXFFHVQVBV9)】这个应用，其在 [Github](https://github.com/cnbluefire/HotLyric) 上开源。
+
+如果您正在使用 Linux，可以尝试 【[OSDLyrics](https://github.com/osdlyrics/osdlyrics)】，并搭配 [Revincx 的 Fork](https://github.com/Revincx/YesPlayMusic) 使用。
+
 ## M1 芯片的 Mac 运行时提示已损坏怎么办？
 
 将 YesPlayMusic 安装至 `/Applications` 后，在终端里执行
@@ -57,8 +65,10 @@
 
 暂无计划支持移动端，也无计划做安卓或 iOS 客户端。
 
-目前网页端支持 PWA ，可以通过浏览器访问 demo 等实例安装。
+目前网页端支持 PWA ，可以通过浏览器访问 demo（已不可用） 等实例安装。
 目前移动体验不太好，之后可能会有移动适配版放出，敬请期待。
+
+> 📦 正在开发的YesPlayMusic 2.0 对移动端作了比较好的适配。
 
 > 📎 （由 GrassBlock 部署）第三方的移动端网页适配版：<https://ypm-lab-m.vercel.app/> （credit: [pr#1248](https://github.com/qier222/YesPlayMusic/pull/1248)
 
@@ -88,4 +98,4 @@ v1 的 Apple Music 歌单是写死的，纯粹是为了增加 YesPlayMusic 首�
 
 ## 没有想提出的问题？
 
-欢迎 [开 issue](https://github.com/qier222/YesPlayMusic/issues/new/choose)、在 [discussions](https://github.com/qier222/YesPlayMusic/discussions) 提出，或者是到 Telegram 询问，开发者将尽量为您解决。
+欢迎 [开 issue](https://github.com/qier222/YesPlayMusic/issues/new/choose)、在 [discussions](https://github.com/qier222/YesPlayMusic/discussions) 提出，或者是到 [Telegram 群组](https://t.me/yesplaymusic) 询问，开发者将尽量为您解决。
